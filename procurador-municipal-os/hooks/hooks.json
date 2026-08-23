@@ -1,0 +1,14 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "echo '[procurador-municipal-os] Advocacia pública municipal carregada. Use /procurador para abrir o caso — a tese sai conferida contra o repetitivo vigente.'"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "procurador-municipal-os-marketplace",
+  "description": "Marketplace oficial do Procurador Municipal OS, para advocacia pública municipal e escritórios que atendem municípios.",
+  "owner": {
+    "name": "Sbroggio Advocacia & IA Combativa"
+  },
+  "plugins": [
+    {
+      "name": "procurador-municipal-os",
+      "source": "./procurador-municipal-os",
+      "description": "Sistema operacional do procurador municipal e do escritório que atende municípios: prerrogativas fazendárias, execução fiscal, defesa do ente, parecer consultivo, tributos municipais e controle de vigência.",
+      "author": {
+        "name": "Sbroggio Advocacia & IA Combativa"
+      }
+    }
+  ]
+}
