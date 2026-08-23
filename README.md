@@ -1,6 +1,6 @@
 # Procurador Municipal OS — marketplace
 
-Marketplace local do plugin **Procurador Municipal OS**, voltado à advocacia pública municipal e
+Marketplace oficial do plugin **Procurador Municipal OS**, voltado à advocacia pública municipal e
 a escritórios que atendem municípios.
 
 ## Instalação
